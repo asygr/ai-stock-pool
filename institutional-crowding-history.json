@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updatedAt": "2026-12-26T04:12:05.844252+00:00",
+  "updatedAt": "2026-12-26T16:16:14.980673+00:00",
   "benchmark": "SOXX",
   "snapshots": [
     {
@@ -6380,7 +6380,7 @@
     },
     {
       "date": "2026-12-26",
-      "asOf": "2026-12-26T04:12:05.843171+00:00",
+      "asOf": "2026-12-26T16:16:14.978718+00:00",
       "rows": [
         {
           "ticker": "AMD",
@@ -6445,7 +6445,7 @@
           "epsEstimate": 2.87212,
           "revenueEstimate": 130445035360.0,
           "targetRaises45d": 0,
-          "targetCuts45d": 13
+          "targetCuts45d": 12
         },
         {
           "ticker": "SMCI",
