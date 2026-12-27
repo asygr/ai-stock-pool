@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-27T18:57:41.349311+00:00",
+  "asOf": "2026-12-27T22:58:22.376440+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -227,10 +227,10 @@
           "phase": "escalation"
         },
         {
-          "title": "US, Canada negotiators race to ink a deal as Trump’s tariff deadline looms - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWdpekRSY3BBLVF6Z3QyUmw0cUR0M241SlRDamlveDltdVhRMld6bG1xSWhiWTB5blBrUDJkVEpLV0tURWFpSXVEZUhlcm45OTFXWTdGUGVBUURxRkhaMWloclZuZUhMU2E5ZDFjLTFLdzgzdURfT1RMeHI1T0lZdnJXSFFsbXdwcmdkODlrZkFXZE1LWGxNZDNxTnY4bXJnaEdZTngtRllGOEdITDh6d3NxbEwyVDTSAbwBQVVfeXFMTkZNWXpNQmQwUWVQbnNGMkZYR2E4TXhid1Bab1U0YUlEWnU5NVVRWjltYS1EMFV6bks4SEg1anZPT1VEcURtVjliUnVGcTJJbFJNWHE2QUE5NktJVF90NTFaUzB1OXRVVmtsbHhxbzluT0h5WWFCazdRTC1qaGw2Ui1hSU92c2ktbEdQN2owQ0dkRTFLemxueXhQWXNydkFCcUVtZU5qWTRWQkl2WlBlSzQyUUVLaVd4enBTM0w?oc=5",
-          "source": "Al Jazeera",
-          "publishedAt": "2026-08-21T07:00:00+00:00",
+          "title": "Trump tariffs fallout: US court order expands IEEPA refunds to fully liquidated entries - Undercurrent News",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lbDBwSXYtSDBMaGNCMXNiVm1QU0htVGlHU1FDVi1NVE5zai11TmpKc2hydkt1elpKVjZTOVhLNW56clZEZmNmRWtCb1hFYzdIWWdkOFFfeEZVUml0Vm1EaFllV1ZubjJrcUVuLVE5dkVVSEdG?oc=5",
+          "source": "Undercurrent News",
+          "publishedAt": "2026-08-11T07:00:00+00:00",
           "phase": "escalation"
         }
       ],
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-27T18:57:38.661947+00:00",
+      "updatedAt": "2026-12-27T22:58:21.686692+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -251,39 +251,39 @@
       "name": "科技与出口管制",
       "phase": "escalation",
       "phaseCounts": {
-        "escalation": 3,
+        "escalation": 4,
         "softening": 0,
         "execution": 0,
-        "monitoring": 5
+        "monitoring": 4
       },
       "items": [
+        {
+          "title": "Trump says he won’t sign chip export bill, but will allow it to take effect - CNN",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+          "source": "CNN",
+          "publishedAt": "2026-12-27T21:39:02+00:00",
+          "phase": "monitoring"
+        },
         {
           "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
           "source": "Reuters",
-          "publishedAt": "2026-12-25T09:49:37+00:00",
+          "publishedAt": "2026-12-24T18:00:44+00:00",
           "phase": "escalation"
         },
         {
-          "title": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
-          "source": "Bloomberg.com",
-          "publishedAt": "2026-12-25T12:04:36+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Trump Reportedly Rules Out a Veto on the China Chip Bill. SK Hynix’s China Fabs Just Lost Their Way Out - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNUFmNk5SeHpmUUNZUVVXUGhWQTdGSlVzeE1FTXk5LW1wS3NYRXY0X1BKaDJQTDZ6TmxTdV82di1Wb2JOUHJjVkNjUFYtaFhmcnNldHptNFpPTlF1M0xpSTA4VEZtemctUkQtSlM1YVlzR1d0czVIMkNScXhEaHBvS1VFeHZ6TDV6TmNqYUkxUF9RdXlZRHg3bkRYMVhzTGc?oc=5",
-          "source": "Yahoo Finance",
-          "publishedAt": "2026-12-26T17:50:22+00:00",
-          "phase": "monitoring"
-        },
-        {
-          "title": "Supply chain ‘chaos’: China warns US against signing export bill - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTl9lUVRXbS1hTmk4WVljb0xMZkFRWU1wbW5WcElxd3pfb0k0eGNQMmR0OE4wT21UQ29wVGpWdVBjRzVBY25pUDJwQTl5M2pxZjZkLXh4WnZ0aEtZQ19sa2F5S3hDOGRJZF93U01sbVJ2MXhxZUxkX1liTG1VaVNsRXZXbHVDU19BY0k5aXpObW9GNjJtajd2ODZiVXhBUE1xdFhHTm9Wd01aZ9IBrwFBVV95cUxNQmxvZGQ0VVhscHhuWmNDUmY3M294bWhGdVlFdngtbjdQN0tuM2RCQjJhRktTaHZtcnRQM3dfRzNJRGhQR1ZTcmVvdzkzWklNUFFWUmF2LVdCWEJhbEd2SjVIT0ZVVDRHVEFoWEtYUkN2ekp5dlFlS0tUd001VWlXaTJGVjN2Sm51RU5oQWJqbTFMR3dCZjBIQnhjclZBajdOQTdRY1VIRC1tUGtiM3M0?oc=5",
+          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
           "source": "Al Jazeera",
-          "publishedAt": "2026-12-25T15:07:09+00:00",
+          "publishedAt": "2026-12-25T09:03:34+00:00",
           "phase": "monitoring"
+        },
+        {
+          "title": "Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing’s threats - UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemVnQkRaS1pXUFZJSDF6ZVM0V2NpLTU1WjQxMGZXU0syMjEtUm5Dd2JHa2k3N0YzWHNpVFUtZU9uMi1BTnFLbzFOYlUzWjB6V1RVcUZqSHhONmV4ZDYxZ194M3duTkp2S19yZk9UcjFXdjZ3M3hpYVRYLXJMRllkTnBB?oc=5",
+          "source": "UkrMedia News",
+          "publishedAt": "2026-12-27T08:54:56+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-27T18:57:38.554830+00:00",
+      "updatedAt": "2026-12-27T22:58:21.578722+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -324,18 +324,18 @@
           "phase": "softening"
         },
         {
-          "title": "Iran won’t bow to military action or sanctions and will retain nuclear program, country’s president tells UNGA - Jewish Telegraphic Agency",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcTl6d2xJUUl6eTNZT2ZadzlzU2xETENQeElYUzFYcXItUUtnUDBSdnFESmxBak5jVHF2NkNtN3h6eU1MSTlJdUlPWlJzOHVsMXNzU1JoZDNRYTVkZlk3dXBySjVtZTFTSU8tSWI2Y1VKWlZHUVp3Z2tXUmFReXhPdWZBMUJUWl8zWFJndWV6OV9DTjY4WXNvWVBCN3VhNnEzbm1rWUIwZmdXUHUxZF9obVZqV01mZHliNjE4Ql9wR2VSR1luaEVaYlNxWjlENnIyUDVrVFg2YjVJbFVKUEE?oc=5",
-          "source": "Jewish Telegraphic Agency",
-          "publishedAt": "2026-09-23T07:00:00+00:00",
-          "phase": "escalation"
-        },
-        {
           "title": "Trump rejects Iran’s seven-day ceasefire plan, sees renewed bombing after midterms - Ynetnews",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1bTVYeG5NdnkzdVBkcmtIdkdrbzlMN3hwV2t3NktqVENxUDV5anZEd3p2WEhZcmt0dEJLTlFlcUUwLXJoT0ZLallSaWpZOTUxQkdteFpB?oc=5",
           "source": "Ynetnews",
           "publishedAt": "2026-09-25T07:00:00+00:00",
           "phase": "softening"
+        },
+        {
+          "title": "U.S. officials believe sanctions could hurt Iran more than bombs - Axios",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKWnotVXlUcGZSMVN3RUNfWFhlY1d2dFFQWU4talV0ZVdZc2Y2djk4bDFnd01tVTZ6VUlUSVFESWs0WjFEamFVdy02d01aMnhtYmVvWTlaZ0xsLTRZSzNWdVVET2VlUGdIdWExZ3paelQyVTlvQXdKZzFuQ1oxdjA?oc=5",
+          "source": "Axios",
+          "publishedAt": "2026-07-27T07:00:00+00:00",
+          "phase": "escalation"
         }
       ],
       "poolCategories": [
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-27T18:57:38.766555+00:00",
+      "updatedAt": "2026-12-27T22:58:21.727332+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2026-12-27T18:57:38.808069+00:00",
+      "updatedAt": "2026-12-27T22:58:21.758862+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "政策仍有推进空间，不能只因市场回撤就预判软化。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2026-12-27T18:57:41.347109+00:00",
+    "asOf": "2026-12-27T22:58:22.375160+00:00",
     "aggregateScore": 65.9,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
