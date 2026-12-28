@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
   "runs": 3,
   "stories": 2,
-  "items": []
+  "items": [
+    {
+      "ticker": "AMD",
+      "company": "Advanced Micro Devices",
+      "market": "美股",
+      "category": "数据存储",
+      "sector": "数据存储",
+      "chain_layer": "上游",
+      "theme": "HBM 内存与上下文存储",
+      "score": 47,
+      "runs": 3,
+      "since": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "stories": [
+        {
+          "title": "[News] SK hynix Reportedly Builds U.S. Testbed to Validate Memory with NVIDIA, AMD AI Chips Amid Custom HBM Push - TrendForce",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX3BEVmxxeEsyUmNpaEtINlY0azdfX0RpUTJsUHJZVEp4RlljQWV1S0l3UFBrYXFRNEZJUjNBbzFDX0U4YVh6SE1WUnhDWHdRd192QXN2LWRyMlhFQTA5a0h1LUdScFBjYWZSTThNZlFqMGRBM1RFRG9pdEk0QjN2QkREWkFhNXR4MHplQVhsTHpZTmE3WkI2OWFLS2FKYW1aSHEwR3V5dlNIRENOYkQ5UzJhUFo4SEhjSTVDZXNJWnctMC12TVZ6ZmVuTmQ3bUJXcnNWUjBHSnRQSVNyM1Q5dG1hd29XbDQ?oc=5",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "AI tool updates, Dec 25: AMD Silo and 14 more - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTXE1RktndFNSZ2VXT0JOdl91ZlpucnJqY29RNVpKbWh3OENPd2NGWXpLZkxBYVRpRUlrenpjRjlyU2JmQ0ZqSk5FaGJzLUgtSnI4ZDA1bjRod1BxTzh0RFp1WW9fejVrcVBURGJ3NUNlajhFNmE1bnkwZVA1OU5HVkp4Zlg?oc=5",
+          "date": "2026-12-22"
+        }
+      ]
+    }
+  ]
 }
