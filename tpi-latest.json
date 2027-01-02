@@ -1,5 +1,5 @@
 {
-  "asOf": "2027-01-01T20:04:42.658433+00:00",
+  "asOf": "2027-01-02T01:19:27.505626+00:00",
   "version": "0.4-expectations-event-history",
   "status": "live",
   "cacheSeconds": 300,
@@ -68,8 +68,8 @@
       "direction": "下跌增加压力",
       "interpretation": "股市回撤会强化政策反馈；上涨则释放压力。",
       "updatedAt": "2026-12-31T21:30:26+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -84,8 +84,8 @@
       "direction": "指数上升增加压力",
       "interpretation": "波动率抬升意味着政策冲击更难被市场消化。",
       "updatedAt": "2026-12-31T21:15:01+00:00",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceTier": "market",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
@@ -242,7 +242,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tariffs+trade+exemption+delay+deal&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T20:04:42.067460+00:00",
+      "updatedAt": "2027-01-02T01:19:19.893113+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -261,7 +261,7 @@
           "title": "US chip curbs on China set to become law, risking renewed trade tensions - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
           "source": "Reuters",
-          "publishedAt": "2027-01-01T15:01:02+00:00",
+          "publishedAt": "2027-01-01T22:45:17+00:00",
           "phase": "monitoring"
         },
         {
@@ -272,9 +272,9 @@
           "phase": "monitoring"
         },
         {
-          "title": "China Set to Start With Measured Retaliation Over US Chip Curbs - Bloomberg",
+          "title": "China Set to Start With Measured Retaliation Over US Chip Curbs - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeWVVdElkV1JNRU4tdnVzWGtFaTFQanAtV1JFX3Nnd0VYU0NDeG03elk3OHp3azZqcTlkQll6NXRDVG90XzlROE5IRThFNmk2UEVnZ05lcDNZZGRsZ1dhVkViMWg2OEp0ajhjN25KSVhLLWprZWszaE1zdE1LY0M4RzB3UmhLV09RQmlwcExzTDN0RDFNQzA5RmlTUFFWdXo3YmpTeVd2WnhxVERFeEdMSVJSUUI?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "publishedAt": "2026-12-31T10:05:25+00:00",
           "phase": "escalation"
         },
@@ -294,7 +294,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+semiconductor+AI+export+controls+sanctions+waiver&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T20:04:42.006039+00:00",
+      "updatedAt": "2027-01-02T01:19:19.728547+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -310,10 +310,17 @@
       },
       "items": [
         {
-          "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence - PBS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFljSkZuU0FNLXdlUmNNalRacVZYb2drbktzZV9mejNvOUVULVFnN3ZxaUIzaUNpUFhVWjRiVU1sZFA5TlhJUnpoWW5FRWt5dUtPRF9JbVlTOVdKTF9ydk9CU1Y4ZTgybU80eXJubFRlaVhRZkRKZ1hZV3h0YS1lQ3h2SVF2MFNzRnlQZGJIYzN6RS1Rb2pVMHFJX2VGYUtQeS0tN01OU09TVk5TZUozaUZhMnJsYi0tRjFxSWJjeGowN1N3ZVFlVGtYdno?oc=5",
-          "source": "PBS",
-          "publishedAt": "2027-01-01T14:05:55+00:00",
+          "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
+          "source": "The New York Times",
+          "publishedAt": "2026-12-31T00:13:19+00:00",
+          "phase": "escalation"
+        },
+        {
+          "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDZESDJFM0lNb0Z2cFV6TDdFTkxxdUtaeVRGeFJJWHJaem9lQ2hXY0g3U0FSZGlsTktfc1V2M1NlcDdtcG9NYjZtaUprdmJQZ3lEa1BRZS1XSkFiakFuaGtkR0RWOWRnNVZkT1BxdHgxQ1h4WGMzdmJEc1djMjl2VU11elU3VU1TUHZ2WHBUazFodVdzdy0xbnAyRkZDRVZFLUpZaTRoWW9PMHRCRzFCb1JmZzUyRm15TUdrQ9IBwgFBVV95cUxOLXFQQ19zNGVuQzRpTVo3NzI3RXRzYjFXMUJwV0RzYzFWLTBGOWF5Q2xuMjluc0hXY09EVjdEZThhS3lmZDNrSmxSSnlqQzUzYV9WQmhaNllTUkJzUDNqaDRpUHRVanpZeFBaRVViTFlLT2kxbHU3NlplSU54cFZfZS1QN3FUSG9kemVSMnhUTjVhSG9nUk1jQ1JjSDVFSjNJTWN1emtEd3RqQjdZUDdxWFVTODNLTy1pS3lPempYV1FXUQ?oc=5",
+          "source": "Fox News",
+          "publishedAt": "2027-01-01T22:59:50+00:00",
           "phase": "escalation"
         },
         {
@@ -324,17 +331,10 @@
           "phase": "escalation"
         },
         {
-          "title": "Trump Weighs New Round of Major Strikes Against Iran - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
-          "source": "The New York Times",
-          "publishedAt": "2026-12-31T00:13:19+00:00",
-          "phase": "escalation"
-        },
-        {
-          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrWUwxRlBUS2R4eWlDdXByRk5oTmhpS04wNEZ1ZzVsZzZtMWJveWxmb2RGUWhHOThIaGVZd3lucVh2SlVqd0FzQlIxUnlqc1VKcFFudWl6d2tUQzdUZUFYVWZOMkJybUpQMVhmU09pMC1HUnozalM2aTdR0gF_QVVfeXFMUDVtRzlyeWF2VXJsYVloUzJodG5Md2o1YVBuRU5yc25Pd01PdkdraGFJZWZiSXdJeXBzRi0zaUJYSzh6Z1JTTjFUUXlHcnVmRTh5SzdjdVlnUTlQQlp1bGxEVU83Q2ZaSkt5ZXZtc1RtRHFGUU9lSXlCQUh3TjRWaw?oc=5",
-          "source": "CNBC",
-          "publishedAt": "2026-12-31T12:26:03+00:00",
+          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
+          "source": "PBS",
+          "publishedAt": "2026-12-31T00:47:30+00:00",
           "phase": "escalation"
         }
       ],
@@ -346,7 +346,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+military+strike+ceasefire+talks+sanctions&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T20:04:42.061271+00:00",
+      "updatedAt": "2027-01-02T01:19:19.688066+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     },
@@ -398,7 +398,7 @@
       ],
       "sourceName": "Google News RSS",
       "sourceUrl": "https://news.google.com/rss/search?q=Trump+tax+spending+budget+manufacturing+subsidy+policy&hl=en-US&gl=US&ceid=US%3Aen",
-      "updatedAt": "2027-01-01T20:04:42.065288+00:00",
+      "updatedAt": "2027-01-02T01:19:19.709266+00:00",
       "phaseLabel": "强硬升级",
       "pressureInteraction": "强硬升级与高压力并存，最容易出现高波动和后续政策修正。"
     }
@@ -406,7 +406,7 @@
   "policyEventErrors": {},
   "institutionalCrowding": {
     "status": "live",
-    "asOf": "2027-01-01T20:04:42.656204+00:00",
+    "asOf": "2027-01-02T01:19:27.504207+00:00",
     "aggregateScore": 68.2,
     "aggregateLabel": "偏高",
     "highRiskCount": 4,
@@ -1849,7 +1849,7 @@
           "epsChange30d": 8.3,
           "epsChange60d": 7.9,
           "revenueChange30d": 23.6,
-          "revenueChange60d": 23.6
+          "revenueChange60d": 23.4
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -1866,9 +1866,9 @@
             "revenue": {
               "current": 3895483880.0,
               "value30dAgo": 3152214940.0,
-              "value60dAgo": 3151995970.0,
+              "value60dAgo": 3155914360.0,
               "change30d": 23.6,
-              "change60d": 23.6,
+              "change60d": 23.4,
               "historyStatus": "ready"
             }
           },
@@ -1886,9 +1886,9 @@
               "revenue": {
                 "current": 3895483880.0,
                 "value30dAgo": 3152214940.0,
-                "value60dAgo": 3151995970.0,
+                "value60dAgo": 3155914360.0,
                 "change30d": 23.6,
-                "change60d": 23.6,
+                "change60d": 23.4,
                 "historyStatus": "ready"
               }
             },
@@ -1952,7 +1952,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 7.5,
+        "scoreChange7d": 0.0,
         "historyStatus": {
           "points": 81,
           "firstDate": "2026-08-04",
@@ -3146,8 +3146,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 79,
-          "label": "股价已先跌79天，机构尚未下调"
+          "waitingDays": 80,
+          "label": "股价已先跌80天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -4537,7 +4537,7 @@
           "analystCount": 45,
           "epsChange30d": 3.7,
           "epsChange60d": 3.2,
-          "revenueChange30d": 11.0,
+          "revenueChange30d": 11.1,
           "revenueChange60d": 11.0
         },
         "expectations": {
@@ -4554,9 +4554,9 @@
             },
             "revenue": {
               "current": 68548971780.0,
-              "value30dAgo": 61756168190.0,
+              "value30dAgo": 61685378370.0,
               "value60dAgo": 61744368110.0,
-              "change30d": 11.0,
+              "change30d": 11.1,
               "change60d": 11.0,
               "historyStatus": "ready"
             }
@@ -4574,9 +4574,9 @@
               },
               "revenue": {
                 "current": 68548971780.0,
-                "value30dAgo": 61756168190.0,
+                "value30dAgo": 61685378370.0,
                 "value60dAgo": 61744368110.0,
-                "change30d": 11.0,
+                "change30d": 11.1,
                 "change60d": 11.0,
                 "historyStatus": "ready"
               }
@@ -4641,7 +4641,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 19.7,
+        "scoreChange7d": 2.4,
         "historyStatus": {
           "points": 81,
           "firstDate": "2026-08-04",
@@ -7328,7 +7328,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 17.3,
+        "scoreChange7d": 19.0,
         "historyStatus": {
           "points": 81,
           "firstDate": "2026-08-04",
@@ -9913,7 +9913,7 @@
           "epsChange30d": 0.2,
           "epsChange60d": 10.7,
           "revenueChange30d": -0.0,
-          "revenueChange60d": 30.3
+          "revenueChange60d": 30.2
         },
         "expectations": {
           "primaryPeriod": "0q",
@@ -9930,9 +9930,9 @@
             "revenue": {
               "current": 17054088220.0,
               "value30dAgo": 17056738549.0,
-              "value60dAgo": 13092087100.0,
+              "value60dAgo": 13093900260.0,
               "change30d": -0.0,
-              "change60d": 30.3,
+              "change60d": 30.2,
               "historyStatus": "ready"
             }
           },
@@ -9950,9 +9950,9 @@
               "revenue": {
                 "current": 17054088220.0,
                 "value30dAgo": 17056738549.0,
-                "value60dAgo": 13092087100.0,
+                "value60dAgo": 13093900260.0,
                 "change30d": -0.0,
-                "change60d": 30.3,
+                "change60d": 30.2,
                 "historyStatus": "ready"
               }
             },
@@ -12594,7 +12594,7 @@
             },
             "revenue": {
               "current": 38801644780.0,
-              "value30dAgo": 34906205760.0,
+              "value30dAgo": 34892389970.0,
               "value60dAgo": 34906205760.0,
               "change30d": 11.2,
               "change60d": 11.2,
@@ -12614,7 +12614,7 @@
               },
               "revenue": {
                 "current": 38801644780.0,
-                "value30dAgo": 34906205760.0,
+                "value30dAgo": 34892389970.0,
                 "value60dAgo": 34906205760.0,
                 "change30d": 11.2,
                 "change60d": 11.2,
@@ -12681,7 +12681,7 @@
           ],
           "method": "EPS修正来自Yahoo当前、30日前和60日前一致预期；收入修正由每日时点快照计算。"
         },
-        "scoreChange7d": 17.0,
+        "scoreChange7d": 7.0,
         "historyStatus": {
           "points": 81,
           "firstDate": "2026-08-04",
@@ -13875,8 +13875,8 @@
           "breakDate": "2026-10-14",
           "firstCutDate": null,
           "lagDays": null,
-          "waitingDays": 79,
-          "label": "股价已先跌79天，机构尚未下调"
+          "waitingDays": 80,
+          "label": "股价已先跌80天，机构尚未下调"
         },
         "targetEvents": [
           {
@@ -16322,8 +16322,8 @@
     {
       "id": "spx",
       "name": "标普500",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-31T21:30:26+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/"
@@ -16331,8 +16331,8 @@
     {
       "id": "vix",
       "name": "股市恐慌",
-      "freshness": "live",
-      "freshnessLabel": "最新交易时点",
+      "freshness": "delayed",
+      "freshnessLabel": "最近交易日",
       "updatedAt": "2026-12-31T21:15:01+00:00",
       "sourceName": "Yahoo Finance 市场数据",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EVIX/"
